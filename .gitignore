@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# local-only MCP server config (personal dev-workflow tooling, not for public repo)
+.mcp.json
