@@ -39,7 +39,7 @@ const textColor = variant === 'light' ? 'text-ink' : variant === 'teal' ? 'text-
 					<slot name="heading" />
 					<slot />
 				</div>
-				<div class="parallax-art relative hidden overflow-hidden border-l border-border-dark pl-10 md:block">
+				<div class="parallax-art relative hidden overflow-hidden border-l border-border-dark pl-10 md:block" aria-hidden="true">
 					<div class="pointer-events-none absolute -top-10 -right-10 opacity-90">
 						<Circle color="var(--color-pink)" size="160px" />
 					</div>
@@ -59,7 +59,7 @@ const textColor = variant === 'light' ? 'text-ink' : variant === 'teal' ? 'text-
 			</div>
 		) : (
 			<>
-				<div class="parallax-art pointer-events-none absolute inset-0">
+				<div class="parallax-art pointer-events-none absolute inset-0" aria-hidden="true">
 					{variant === 'dark' && <HeroArt />}
 					{variant === 'light' && <LightSectionArt />}
 					{variant === 'teal' && (

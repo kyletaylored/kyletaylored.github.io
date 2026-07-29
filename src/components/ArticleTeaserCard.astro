@@ -43,7 +43,7 @@ const gradients = [
 	'from-[#050510] to-[#0a0a1a]',
 	'from-[#1a1008] to-[#2a1a00]',
 ];
-const pillColors = ['bg-pink text-white', 'bg-yellow text-ink', 'bg-teal text-ink', 'bg-blue text-white'];
+const pillColors = ['bg-pink text-ink', 'bg-yellow text-ink', 'bg-teal text-ink', 'bg-blue text-ink'];
 const hash = entry.id.split('').reduce((acc, ch) => acc + ch.charCodeAt(0), 0);
 const gradient = gradients[hash % gradients.length];
 const pillColor = pillColors[hash % pillColors.length];
@@ -54,20 +54,20 @@ const pillColor = pillColors[hash % pillColors.length];
 		<a href={`/${hrefBase}/${entry.id}/`} class="flex flex-col overflow-hidden rounded-md border border-border bg-white">
 			<div class={`relative aspect-video overflow-hidden bg-gradient-to-br ${gradient}`}>
 				<img src={ogFallback} alt="" class="absolute inset-0 h-full w-full object-cover" />
-				<span class="absolute top-3 right-3.5 rounded-full bg-pink px-2.5 py-0.5 text-[10px] font-semibold text-white">
+				<span class="absolute top-3 right-3.5 rounded-full bg-[var(--color-pink-badge)] px-2.5 py-0.5 text-[10px] font-semibold text-white">
 					Featured
 				</span>
 			</div>
 			<div class="flex flex-1 flex-col gap-2 p-5">
 				<div class="flex items-center gap-2">
-					<span class="text-[10px] font-semibold tracking-wide text-teal uppercase">{category}</span>
+					<span class="text-[10px] font-semibold tracking-wide text-[var(--color-teal-text)] uppercase">{category}</span>
 					<span class="text-[10px] text-border-dark">&middot;</span>
-					<span class="font-mono text-[10px] text-muted-light">{readingTime} min read</span>
+					<span class="font-mono text-[10px] text-muted">{readingTime} min read</span>
 				</div>
 				<div class="text-lg leading-snug font-bold text-ink">{title}</div>
 				<div class="flex-1 text-sm leading-snug text-muted">{description}</div>
 				<div class="mt-1 flex items-center justify-between">
-					<span class="font-mono text-[10px] text-muted-light">
+					<span class="font-mono text-[10px] text-muted">
 						<FormattedDate date={pubDate} />
 					</span>
 					<span class="text-sm text-ink">&rarr;</span>
@@ -88,10 +88,10 @@ const pillColor = pillColors[hash % pillColors.length];
 				<img src={ogFallback} alt="" class="absolute inset-0 h-full w-full object-cover" />
 			</div>
 			<div class="flex min-w-0 flex-1 flex-col justify-center gap-1.5 px-4 py-3.5">
-				<div class="text-[10px] font-semibold tracking-wide text-teal uppercase">{category}</div>
+				<div class="text-[10px] font-semibold tracking-wide text-[var(--color-teal-text)] uppercase">{category}</div>
 				<div class="text-sm leading-tight font-bold text-ink">{title}</div>
 				<div class="flex items-center justify-between">
-					<span class="font-mono text-[10px] text-muted-light">
+					<span class="font-mono text-[10px] text-muted">
 						{readingTime} min &middot; <FormattedDate date={pubDate} />
 					</span>
 					<span class="text-xs text-ink">&rarr;</span>
@@ -115,7 +115,7 @@ const pillColor = pillColors[hash % pillColors.length];
 				<div class="text-sm leading-snug font-bold text-ink">{title}</div>
 				<div class="flex-1 text-sm leading-relaxed text-muted">{description}</div>
 				<div class="mt-1 flex items-center justify-between">
-					<span class="font-mono text-[10px] text-muted-light">
+					<span class="font-mono text-[10px] text-muted">
 						{readingTime} min &middot; <FormattedDate date={pubDate} />
 					</span>
 					<span class="text-xs text-ink">&rarr;</span>
