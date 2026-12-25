@@ -60,6 +60,8 @@ Kyle wants the blog to sound like they write now, not like the 2013 posts. The v
 
 Small habits, to use lightly: starting a sentence with "So" or "Anyways", "basically" and "honestly", a "hah" here and there, a word in capitals for emphasis, and exclamation points when you're being friendly. One or two in a section sounds like Kyle. One in every sentence sounds like an impression of Kyle.
 
+Mild swearing is fine ("damn", "what the hell") when it fits. Nothing stronger.
+
 Leave typos and run-on sentences out. They're from typing fast, not a style.
 
 ## Don't
@@ -89,7 +91,6 @@ The event announcements and the 2018 DrupalVM post are more formal, so don't use
 
 Stories, opinions, numbers, quotes, or how something felt. If a draft needs one, leave `[KYLE: what happened here?]` in the text.
 
-## Questions for Kyle
+## Question for Kyle
 
-- Is swearing at the 2013 level ("so damn it, I'll make it work") still fine now that the site is also a portfolio?
 - Any words you'd never use?
