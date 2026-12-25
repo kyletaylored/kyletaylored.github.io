@@ -46,7 +46,7 @@ Write like you're telling a coworker about it. Open with what happened, get to t
 
 ## What's changed since the old posts
 
-The voice is the same, but it's more direct. Where this section and an old post disagree, go with this section.
+Kyle wants the blog to sound like they write now, not like the 2013 posts. The voice is the same, but it's more direct. Where this section and an old post disagree, go with this section.
 
 - **Get to the point sooner.** A sentence or two on why you're writing, then into it. The long comic setups from 2013 are now an occasional treat.
 - **Keep the humor short.** It mostly lives in a quick aside or a few words in parentheses, then the explanation carries on.
@@ -75,7 +75,9 @@ These all come from the newer copy on this site.
 | Describe the vibe | "A deeply unserious tool" | Say what it does. If it's funny, it'll be funny |
 | Shrink it | "a small interactive, playful device" | Say what it does |
 
-## Which posts to copy
+## Which posts to learn from
+
+Use these for structure. Take the tone from "What's changed since the old posts".
 
 - **Personal:** Starting fresh on Postach.io
 - **How-to:** Fighting Field Labels, Facet Blocks
@@ -89,6 +91,5 @@ Stories, opinions, numbers, quotes, or how something felt. If a draft needs one,
 
 ## Questions for Kyle
 
-- Does "What's changed" sound right, or do you want the blog to be jokier than your everyday writing, like the old posts?
 - Is swearing at the 2013 level ("so damn it, I'll make it work") still fine now that the site is also a portfolio?
 - Any words you'd never use?
