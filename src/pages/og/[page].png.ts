@@ -4,6 +4,7 @@ import { getEntry } from 'astro:content';
 import site from '../../data/site.json';
 import { shapesToSatori, type Shape } from '../../lib/bannerArt';
 import { TEAL, PINK, YELLOW, BLUE, INK, BG, MUTED_DARK } from '../../lib/bannerColors';
+import { loadOgFont } from '../../lib/ogFonts';
 
 // Build-time share image for the site's standalone pages (home, about,
 // contact, and the projects/articles/lab index pages) — these aren't
@@ -62,15 +63,9 @@ const decorShapes: Shape[] = [
 	{ kind: 'hazard', right: 60, bottom: 60, width: 80, height: 18, colorA: YELLOW, colorB: '#1E1E1E', opacity: 0.9 },
 ];
 
-async function fetchFont(family: string, weight: number): Promise<ArrayBuffer> {
-	const res = await fetch(`https://api.fontsource.org/v1/fonts/${family}/latin-${weight}-normal.ttf`);
-	if (!res.ok) throw new Error(`Failed to fetch font ${family}@${weight}: ${res.status}`);
-	return res.arrayBuffer();
-}
-
 const [spaceGroteskBold, spaceMonoRegular] = await Promise.all([
-	fetchFont('space-grotesk', 700),
-	fetchFont('space-mono', 400),
+	loadOgFont('space-grotesk', 700),
+	loadOgFont('space-mono', 400),
 ]);
 
 function renderOgTemplate(page: SitePageData) {
