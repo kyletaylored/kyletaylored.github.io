@@ -1,6 +1,6 @@
 # How Kyle writes
 
-A guide for anyone, or any AI tool, drafting copy for this site. It's based on the posts from 2013 to 2018. Kyle hasn't corrected it yet, so treat it as a first pass.
+A guide for anyone, or any AI tool, drafting copy for this site. The quotes come from posts written between 2013 and 2018. The section on what's changed comes from how Kyle writes day to day now. Kyle hasn't corrected it yet, so treat it as a first pass.
 
 ## The short version
 
@@ -44,6 +44,24 @@ Write like you're telling a coworker about it. Open with what happened, get to t
 > I'm just being weird hanging out with my wife's giant Led Zeppelin picture she likes to keep on the wall. I'm out.
 > ([Starting fresh on Postach.io](../src/content/articles/starting-fresh-on-postach-io.md))
 
+## What's changed since the old posts
+
+The voice is the same, but it's more direct. Where this section and an old post disagree, go with this section.
+
+- **Get to the point sooner.** A sentence or two on why you're writing, then into it. The long comic setups from 2013 are now an occasional treat.
+- **Keep the humor short.** It mostly lives in a quick aside or a few words in parentheses, then the explanation carries on.
+- **Say how well you know the thing.** If you're new to a tool, say so, then say what you found when you looked into it.
+- **Lay out the options, with the catch for each.** Usually two or three real ones, ending with which way you'd lean.
+- **Explain it for someone who doesn't do this for a living.** Say what a term means in the same sentence, or compare it to something familiar. Don't talk down.
+- **Be blunt when you have an opinion,** and give the reason right after it. Owning a mistake gets the same treatment: what happened, what you fixed, move on.
+- **Be specific.** The exact error message, the device, the measurement, what you clicked.
+- **Use numbered steps for instructions,** with the why or the warning tucked under the step it belongs to.
+- **Finish by opening a door:** a question, an offer to help, or an invitation to share ideas.
+
+Small habits, to use lightly: starting a sentence with "So" or "Anyways", "basically" and "honestly", a "hah" here and there, a word in capitals for emphasis, and exclamation points when you're being friendly. One or two in a section sounds like Kyle. One in every sentence sounds like an impression of Kyle.
+
+Leave typos and run-on sentences out. They're from typing fast, not a style.
+
 ## Don't
 
 These all come from the newer copy on this site.
@@ -71,6 +89,6 @@ Stories, opinions, numbers, quotes, or how something felt. If a draft needs one,
 
 ## Questions for Kyle
 
-- Do you still write like this? The newest of these posts is from 2018.
+- Does "What's changed" sound right, or do you want the blog to be jokier than your everyday writing, like the old posts?
 - Is swearing at the 2013 level ("so damn it, I'll make it work") still fine now that the site is also a portfolio?
 - Any words you'd never use?
