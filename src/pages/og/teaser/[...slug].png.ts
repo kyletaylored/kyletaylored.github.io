@@ -3,6 +3,7 @@ import { Resvg } from '@resvg/resvg-js';
 import { getCollection } from 'astro:content';
 import { shapesToSatori, type Shape } from '../../../lib/bannerArt';
 import { TEAL, PINK, YELLOW, BLUE, INK } from '../../../lib/bannerColors';
+import { loadOgFont } from '../../../lib/ogFonts';
 
 // Textless, purpose-built fallback image for ArticleTeaserCard (jam.dev
 // issue #4: the full 1200x630 article-share card from og/[...slug].png.ts
@@ -59,13 +60,7 @@ function recipeFor(slug: string): Shape[] {
 	return RECIPES[hash % RECIPES.length];
 }
 
-async function fetchFont(family: string, weight: number): Promise<ArrayBuffer> {
-	const res = await fetch(`https://api.fontsource.org/v1/fonts/${family}/latin-${weight}-normal.ttf`);
-	if (!res.ok) throw new Error(`Failed to fetch font ${family}@${weight}: ${res.status}`);
-	return res.arrayBuffer();
-}
-
-const spaceGroteskBold = await fetchFont('space-grotesk', 700);
+const spaceGroteskBold = await loadOgFont('space-grotesk', 700);
 
 function renderTeaserTemplate(slug: string) {
 	return {

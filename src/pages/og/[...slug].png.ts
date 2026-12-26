@@ -2,6 +2,7 @@ import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { getCollection } from 'astro:content';
 import { AUTHOR_NAME } from '../../consts';
+import { loadOgFont } from '../../lib/ogFonts';
 
 // Build-time-generated share images, used ONLY as the last-resort fallback
 // when a content entry has neither a heroImage nor a manual seo.ogImage set
@@ -70,15 +71,9 @@ const pages: Record<string, OgPageData> = Object.fromEntries([
 	]),
 ]);
 
-async function fetchFont(family: string, weight: number): Promise<ArrayBuffer> {
-	const res = await fetch(`https://api.fontsource.org/v1/fonts/${family}/latin-${weight}-normal.ttf`);
-	if (!res.ok) throw new Error(`Failed to fetch font ${family}@${weight}: ${res.status}`);
-	return res.arrayBuffer();
-}
-
 const [spaceGroteskBold, spaceMonoRegular] = await Promise.all([
-	fetchFont('space-grotesk', 700),
-	fetchFont('space-mono', 400),
+	loadOgFont('space-grotesk', 700),
+	loadOgFont('space-mono', 400),
 ]);
 
 const TEAL = '#28D7E5';

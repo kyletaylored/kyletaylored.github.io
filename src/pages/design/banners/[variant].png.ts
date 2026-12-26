@@ -5,6 +5,7 @@ import site from '../../../data/site.json';
 import { shapesToSatori } from '../../../lib/bannerArt';
 import { BANNER_SPECS, BANNER_ORDER, type BannerKey } from '../../../lib/bannerSpecs';
 import { TEAL, PINK, INK, BG, MUTED, MUTED_DARK } from '../../../lib/bannerColors';
+import { loadOgFont } from '../../../lib/ogFonts';
 
 // High-resolution (2x) PNG export of the /design/banners preview art, so the
 // banners can be downloaded directly instead of screenshotted out of the
@@ -117,15 +118,9 @@ function buildContent(key: BannerKey): unknown {
 	}
 }
 
-async function fetchFont(family: string, weight: number): Promise<ArrayBuffer> {
-	const res = await fetch(`https://api.fontsource.org/v1/fonts/${family}/latin-${weight}-normal.ttf`);
-	if (!res.ok) throw new Error(`Failed to fetch font ${family}@${weight}: ${res.status}`);
-	return res.arrayBuffer();
-}
-
 const [spaceGroteskBold, spaceMonoRegular] = await Promise.all([
-	fetchFont('space-grotesk', 700),
-	fetchFont('space-mono', 400),
+	loadOgFont('space-grotesk', 700),
+	loadOgFont('space-mono', 400),
 ]);
 
 async function renderBannerPng(key: BannerKey): Promise<Buffer> {
