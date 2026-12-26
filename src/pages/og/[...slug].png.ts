@@ -1,6 +1,7 @@
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { getCollection } from 'astro:content';
+import { getArticles } from '../../lib/articles';
 import { AUTHOR_NAME } from '../../consts';
 import { loadOgFont } from '../../lib/ogFonts';
 
@@ -25,7 +26,7 @@ interface OgPageData {
 	readingTime: number;
 }
 
-const articles = await getCollection('articles', ({ data }) => !data.draft);
+const articles = await getArticles();
 const projects = await getCollection('projects');
 const lab = await getCollection('lab');
 

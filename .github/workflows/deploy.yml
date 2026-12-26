@@ -3,6 +3,10 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
+  # Publishes articles whose pubDate has arrived (see src/lib/articles.ts).
+  # 14:17 UTC is 8:17 AM in Texas, or 9:17 AM during daylight saving time.
+  schedule:
+    - cron: "17 14 * * *"
   workflow_dispatch:
 
 permissions:

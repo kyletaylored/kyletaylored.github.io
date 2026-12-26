@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { getArticles } from '../lib/articles';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/Button.astro';
 import SectionHeader from '../components/SectionHeader.astro';
@@ -23,7 +24,7 @@ const recentProjects = (await getCollection('projects'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 8);
 
-const latestArticles = (await getCollection('articles', ({ data }) => !data.draft))
+const latestArticles = (await getArticles())
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 5);
 

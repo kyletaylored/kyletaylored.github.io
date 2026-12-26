@@ -21,7 +21,8 @@ Read these before writing or changing any copy, post or script:
 - Check technical claims against the project's repo.
 - This repo and its issues are public. Don't name private repos, secret gists or customers.
 - If a post or video shows Datadog, say "I work at Datadog" in it. Check with Kyle that their employer is fine with it before it goes out.
-- `draft: true` only hides a post from the lists. It still gets a public page, and a future `pubDate` doesn't hold a post back. Keep unfinished posts in their pull request until [issue 14](https://github.com/kyletaylored/kyletaylored.github.io/issues/14) is done.
+- Articles go live on their `pubDate`, Texas time, and the site rebuilds every morning. `draft: true` or a future date keeps a post off the public site completely, but both show up in `astro dev`. List articles with `getArticles()` from `src/lib/articles.ts`, never `getCollection('articles')`.
+- The repo is public either way, so keep unfinished posts in their pull request.
 - Kyle reviews and merges. Start each pull request by saying whether it needs their opinion or is only technical.
 
 Planned posts are the [issues labeled `blog`](https://github.com/kyletaylored/kyletaylored.github.io/issues?q=is%3Aissue+label%3Ablog). Kyle's answers are in the comments.
