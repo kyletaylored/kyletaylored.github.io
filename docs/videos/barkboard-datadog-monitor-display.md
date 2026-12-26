@@ -47,6 +47,34 @@ The freeze is fixed now, so the opening shot is a re-creation. Tap an area that 
 
 **Instagram:** I work at Datadog, and this is a personal project. What would you put on a tiny desk screen? This one shows my monitors, and it had a pretty weird bug. Link to the build is in my bio. #esp32 #maker #electronics #sideproject
 
+**Facebook:** (same video, link in the first comment)
+
+> I work at Datadog, and this is a personal project I built for fun. It's a little screen that sits on my desk and shows my monitors. The idea came from someone who did the same thing for PagerDuty. Mine had a pretty weird bug where the screen would freeze but the Wi-Fi kept going, and it took a while to work out why.
+
+**Threads:** (with a photo)
+
+> I work at Datadog, and I made a little desk screen for my monitors as a personal project. I looked at a bunch of other ESP32 web flashers first, and wanted mine to look less technical so everyday people might actually try it.
+>
+> If you've got one of those cheap yellow display boards, what did you put on it?
+
+**X:** (with the video, link in a reply)
+
+> I work at Datadog, and I put my monitors on a tiny desk screen for fun. It kept freezing with no error, and the Wi-Fi never stopped working.
+>
+> It was the scrolling text.
+
+**LinkedIn:** (with a photo or the video)
+
+> I work at Datadog, and I built a little desk display for my monitors as a personal project.
+>
+> The best bug was the screen freezing while the network kept working. No crash, no reboot, no error. The chip has two cores, and the one drawing the screen had run out of memory and got stuck in a loop. Nothing was set up to tell me.
+>
+> The cause was scrolling text. I took it out, and it stopped freezing.
+>
+> I used AI for a lot of the build. It was great at iterating over errors, but a human still had to be in the loop to flash the board and see what it did.
+>
+> The full write-up is on my site.
+
 ## Long version
 
 Worth doing for this one, about 7 minutes. Film the short first.
