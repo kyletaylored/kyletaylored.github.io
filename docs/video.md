@@ -65,6 +65,8 @@ At a normal talking speed that's about 170 to 230 words.
 - Explain a technical word in the same breath, or skip it.
 - Only use things that are in the post or that Kyle said. If something's missing, leave `[KYLE: ...]`.
 - Don't promise something in the hook that the video doesn't show.
+- Write three different hooks and film them all. It takes a minute, and you can pick the best one when you edit.
+- If it feels natural, end on a line or a shot that leads back into the opening, since these videos loop.
 
 ## How the long version is built
 
@@ -105,6 +107,10 @@ Write it as bullet points and talk through them. It'll sound more like you than 
 5. Embed the YouTube video in the post with `YouTubeEmbed`. The post has to be `.mdx` for that.
 6. After a week, write down views, average watch time, and where people stopped watching. Change the hook on the next one if most people leave in the first 3 seconds.
 
+## If you use a video skill or tool
+
+This guide wins where they disagree. Most of them aim for 15 to 55 seconds, which is too short for TikTok to pay. Some also cut words like "basically" and "actually" from captions, and that's how Kyle talks.
+
 ## Script template
 
 Copy this to `docs/videos/<post-slug>.md`.
@@ -119,6 +125,10 @@ Copy this to `docs/videos/<post-slug>.md`.
 ## Script
 | Time | Say | Show | Text on screen |
 |---|---|---|---|
+
+## Other hooks to film
+1. ...
+2. ...
 
 ## Shots to get
 - [ ] ...
