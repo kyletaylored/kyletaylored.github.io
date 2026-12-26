@@ -17,7 +17,7 @@ How to turn a post into a video that Kyle can film in an hour or two and post to
 
 ## What each app pays for
 
-Checked December 26, 2026. The official pages couldn't be opened while writing this, so these come from third-party guides that agree with each other. Look at the monetization page in each app before you count on a number.
+Checked December 26, 2026. The official pages couldn't be opened while writing this, so these come from third-party guides, which mostly agree with each other. Look at the monetization page in each app before you count on a number.
 
 | App | What it takes | What that means for the video |
 |---|---|---|
