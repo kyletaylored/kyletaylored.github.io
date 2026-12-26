@@ -43,15 +43,13 @@ There's a version of the UI that runs on a computer for testing, and it never wo
 
 **The filter that returned nothing.** To save memory, you can tell the JSON library to only keep the fields you need while it reads a response. For a few deeply nested responses, it kept nothing at all. There was no error, it just looked like there was no data. I turned the filter off for those and moved on.
 
-**The em dash.** The board only has a small set of characters it can draw, and one label had an em dash in it, which wasn't in the set. Every time that label redrew, it logged a warning, dozens of times a second.
-
-`[KYLE: you told me you never use em dashes. Was this one the LLM? If so, there's a joke here and it should be yours.]`
+**The em dash.** The board only has a small set of characters it can draw. When you open a case or an incident from a monitor, the title had an em dash in it, which wasn't in the set. Every time that title redrew, it logged a warning, dozens of times a second. I don't use em dashes, so I'm pretty sure that one was the AI.
 
 There are more of these in the [build log](https://github.com/kyletaylored/barkboard/blob/main/docs/CHALLENGES.md) if you like reading about other people's problems.
 
 ## Flashing it from the browser
 
-This was my first time working with Web Serial, which lets a web page talk to a device over USB. I looked at how other ESP projects do their web flashers for inspiration, and tried to make the experience a bit nicer on top.
+This was my first time working with Web Serial, which lets a web page talk to a device over USB. I looked at how other ESP projects do their web flashers for inspiration, then focused on making mine look a little less technical. These boards are very cheap and have a lot packed into them, so I wanted it to be appealing to everyday people who are interested in DIY microcontrollers as a hobby.
 
 So you don't need to install anything to try it:
 
@@ -62,8 +60,6 @@ So you don't need to install anything to try it:
 5. Open the address on the screen and paste in your Datadog keys.
 
 If you don't have a board, there's a [live demo](https://kyletaylored.com/barkboard/flash/#demo) on the same page. It's the same UI code compiled to run in your browser, with made-up data.
-
-`[KYLE: what did you change or add in the flasher that the others didn't have? One or two sentences.]`
 
 ## How much of this was AI?
 
