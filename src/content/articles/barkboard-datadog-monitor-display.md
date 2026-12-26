@@ -17,8 +17,6 @@ It's a personal project that I made for fun, so don't expect a support line.
 
 `[KYLE: photo or short video of it running on your desk goes here]`
 
-`[KYLE: before this publishes, confirm your employer is fine with the post, the name, the Bits artwork, and the line near the end about giving some to customers]`
-
 ## You don't get much to work with
 
 If you're new to microcontrollers, you don't realize how little memory and processing power you have. This board has about 320KB of memory in total. I gave the part that draws the screen 64KB of it, and that has to cover every page, every row in every list, and every animation.

@@ -3,7 +3,7 @@
 **Post:** [`barkboard-datadog-monitor-display.md`](../../src/content/articles/barkboard-datadog-monitor-display.md), planned for January 19, 2027
 **Story:** BarkBoard's screen locked up while the network kept running, and scrolling text turned out to be the cause.
 **Work related:** Yes. Say "I work at Datadog" in the video and put it first in the caption.
-**Before filming:** Confirm your employer is fine with it. Connect the board to a demo Datadog account, so no real alerts, names or customers show up.
+**Before filming:** Connect the board to a demo Datadog account, so no real alerts, names or customers show up.
 
 ## Script
 
