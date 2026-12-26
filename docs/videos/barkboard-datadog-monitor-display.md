@@ -21,6 +21,11 @@ About 85 seconds. Change any words you wouldn't say.
 
 The freeze is fixed now, so the opening shot is a re-creation. Tap an area that doesn't do anything, and don't claim it's the original footage if someone asks.
 
+## Other hooks to film
+
+1. My desk gadget kept freezing, and scrolling text was the reason.
+2. This whole screen runs on 64 kilobytes of memory. Then I added scrolling text.
+
 ## Shots to get
 
 - [ ] Board on your desk, wide
