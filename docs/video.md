@@ -1,6 +1,6 @@
 # Videos that go with posts
 
-How to turn a post into a video that Kyle can film in an hour or two and post to TikTok, Instagram and YouTube. Scripts live in `docs/videos/`, named after the post. Follow [`voice.md`](voice.md) for how it should sound.
+How to turn a post into a video that Kyle can film in an hour or two and post to TikTok, Instagram, YouTube, Facebook and X. The written posts that go with it are in [`social.md`](social.md). Scripts live in `docs/videos/`, named after the post. Follow [`voice.md`](voice.md) for how it should sound.
 
 ## What to make
 
@@ -9,9 +9,9 @@ How to turn a post into a video that Kyle can film in an hour or two and post to
 | **When** | Every post | Only when the post has enough story, or something worth watching step by step |
 | **Shape** | Vertical, 9:16, 1080 x 1920 | Wide, 16:9, 1920 x 1080 or better |
 | **Length** | 65 to 90 seconds | 6 to 10 minutes |
-| **Goes on** | TikTok, YouTube Shorts, Instagram Reels | YouTube, and embedded in the post |
+| **Goes on** | TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, X | YouTube, and embedded in the post |
 
-**Why 65 to 90 seconds?** TikTok only pays for videos over a minute. Shorts and Reels both take up to three minutes. So one video in that range works on all three, and you film once.
+**Why 65 to 90 seconds?** TikTok only pays for videos over a minute. Shorts and Reels both take up to three minutes. Free X accounts stop at 2 minutes 20 seconds. So one video in that range works everywhere, and you film once.
 
 **Why bother with the long one?** It's the better way to earn on YouTube. Views in the Shorts feed don't count toward watch hours, so without long videos you need millions of Shorts views to qualify.
 
@@ -25,8 +25,11 @@ Checked December 26, 2026. The official pages couldn't be opened while writing t
 | **YouTube**, first level (memberships, tips, shopping) | 500 subscribers, 3 uploads in 90 days, and 3,000 watch hours in a year or 3 million Shorts views in 90 days | The first realistic goal |
 | **YouTube**, ad money | 1,000 subscribers, and 4,000 watch hours in a year or 10 million Shorts views in 90 days. **For anyone joining from February 1, 2027: 8,000 hours or 20 million views.** | Long videos do most of the work |
 | **Instagram** | Gifts from 500 followers, subscriptions from 10,000. Bonuses are invite only. | It mostly doesn't pay for views, so use it to reach people |
+| **Facebook** Content Monetization | A Page, or a profile in professional mode. 18 or older, original video. Invite only, and guides disagree on a follower number. | Same file as Instagram, so it's worth posting even before it pays. Tips (Stars) reportedly start at 500 followers. |
+| **X** Original Content Rewards | A paid Premium plan, 500 Premium followers, and reportedly 500,000 views from verified accounts in 90 days | It replaced the old revenue sharing in August 2026. Don't pay for Premium just for this until you're close. |
+| **Threads** | Doesn't pay | Good for conversations and for testing hooks |
 
-Sources: [YouTube's 2027 changes](https://www.searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/), [more on those](https://vidiq.com/blog/post/youtube-partner-program-changes-2027/), [TikTok](https://www.toptal.com/creator/post/how-to-join-the-tiktok-creator-rewards-program), [Instagram](https://www.reachlee.co/guides/instagram-reels-monetization/). Official YouTube page: [Partner Program overview](https://support.google.com/youtube/answer/72851).
+Sources: [YouTube's 2027 changes](https://www.searchenginejournal.com/youtube-updates-partner-program-terms-shorts-payout-rules/585331/), [more on those](https://vidiq.com/blog/post/youtube-partner-program-changes-2027/), [TikTok](https://www.toptal.com/creator/post/how-to-join-the-tiktok-creator-rewards-program), [Instagram](https://www.reachlee.co/guides/instagram-reels-monetization/). [Facebook](https://streamclipping.ai/blog/facebook-reels-monetization), [X](https://tallyterms.com/blog/x-creator-revenue-sharing-requirements), [Threads](https://momentumhive.app/blog/threads-monetization-2026). Official YouTube page: [Partner Program overview](https://support.google.com/youtube/answer/72851).
 
 All of those take a while to reach. Until then, the videos earn their keep by sending people to the post, the project, and the contact page, which is where paid work comes from.
 
@@ -98,10 +101,11 @@ Write it as bullet points and talk through them. It'll sound more like you than 
 ## Posting
 
 1. Publish the post first, so there's somewhere to send people.
-2. Upload the same file to all three, with a caption written for each:
+2. Upload the same file to each app, with a caption written for each:
    - **YouTube Shorts:** a title someone would search for. Link the long video as the related video if there is one.
    - **TikTok:** the words someone would search for in the first line. Duets, stitches and photo posts don't earn.
    - **Instagram:** the question from the end of the video goes first. Put the link in your bio, since caption links don't work.
+   - **Facebook, X, Threads and LinkedIn:** see [`social.md`](social.md).
 3. Three to five specific hashtags are plenty.
 4. Answer comments that day. A good question is the next video.
 5. Embed the YouTube video in the post with `YouTubeEmbed`. The post has to be `.mdx` for that.
@@ -137,6 +141,10 @@ Copy this to `docs/videos/<post-slug>.md`.
 **YouTube Shorts title:**
 **TikTok:**
 **Instagram:**
+**Facebook:**
+**Threads:**
+**X:**
+**LinkedIn:**
 
 ## Long version
 <outline, or "not this time" and why>

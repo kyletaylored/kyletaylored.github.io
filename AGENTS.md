@@ -7,12 +7,13 @@ Before adding UI, check [`src/components/README.md`](./src/components/README.md)
 Read these before writing or changing any copy, post or script:
 
 - [`docs/voice.md`](./docs/voice.md): how Kyle writes. Applies to everything published here, including captions. No em dashes.
-- [`docs/video.md`](./docs/video.md): how to turn a post into a video for TikTok, Instagram and YouTube. It covers format and length, what each app pays for, script structure, filming, editing, posting, and the script template.
+- [`docs/video.md`](./docs/video.md): how to turn a post into a video for TikTok, Instagram, YouTube, Facebook and X. It covers format and length, what each app pays for, script structure, filming, editing, posting, and the script template.
+- [`docs/social.md`](./docs/social.md): the social posts that go with each one, what goes on which app, and when.
 
 **Kyle wants each new post to come with a video.** Social video is part of the plan for the portfolio, consulting work and eventually ad money, so draft the script along with the post:
 
 - Post: `src/content/articles/<slug>.md`
-- Script: `docs/videos/<slug>.md`, in the same pull request
+- Script and social posts: `docs/videos/<slug>.md`, in the same pull request
 
 **Rules**
 
