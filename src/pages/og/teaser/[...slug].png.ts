@@ -1,6 +1,7 @@
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { getCollection } from 'astro:content';
+import { getArticles } from '../../../lib/articles';
 import { shapesToSatori, type Shape } from '../../../lib/bannerArt';
 import { TEAL, PINK, YELLOW, BLUE, INK } from '../../../lib/bannerColors';
 import { loadOgFont } from '../../../lib/ogFonts';
@@ -17,7 +18,7 @@ import { loadOgFont } from '../../../lib/ogFonts';
 // the real title/description text already rendered as real HTML in the
 // card is what carries the copy — this image is decoration only.
 
-const articles = await getCollection('articles', ({ data }) => !data.draft);
+const articles = await getArticles();
 const projects = await getCollection('projects');
 const lab = await getCollection('lab');
 

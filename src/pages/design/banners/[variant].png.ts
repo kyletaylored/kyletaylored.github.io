@@ -1,6 +1,6 @@
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
-import { getCollection } from 'astro:content';
+import { getArticles } from '../../../lib/articles';
 import site from '../../../data/site.json';
 import { shapesToSatori } from '../../../lib/bannerArt';
 import { BANNER_SPECS, BANNER_ORDER, type BannerKey } from '../../../lib/bannerSpecs';
@@ -31,7 +31,7 @@ function brandMark(size: number) {
 	);
 }
 
-const [latestArticle] = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+const [latestArticle] = (await getArticles()).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 

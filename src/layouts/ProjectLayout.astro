@@ -1,5 +1,6 @@
 ---
 import { type CollectionEntry, getCollection } from 'astro:content';
+import { getArticles } from '../lib/articles';
 import BaseLayout from './BaseLayout.astro';
 import Button from '../components/Button.astro';
 import Circle from '../components/decor/Circle.astro';
@@ -49,7 +50,7 @@ const statusChip =
 				archived: { label: 'Archived', color: 'var(--color-muted)' },
 			}[status];
 
-const relatedArticles = (await getCollection('articles', ({ data }) => !data.draft))
+const relatedArticles = (await getArticles())
 	.filter((a) => a.data.tags.some((t) => tags.includes(t)))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 2);

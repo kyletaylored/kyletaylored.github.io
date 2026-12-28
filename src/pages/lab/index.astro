@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { getArticles } from '../../lib/articles';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SectionHeader from '../../components/SectionHeader.astro';
 import LabStatsPanel from '../../components/lab/LabStatsPanel.astro';
@@ -26,7 +27,7 @@ const categories = [
 const categoryByKey = Object.fromEntries(categories.map((c) => [c.key, c]));
 const allEntries = [...entries].sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
-const latestArticles = (await getCollection('articles', ({ data }) => !data.draft))
+const latestArticles = (await getArticles())
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 4);
 

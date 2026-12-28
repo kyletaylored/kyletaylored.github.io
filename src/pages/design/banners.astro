@@ -11,13 +11,13 @@
 // (data-pagefind-ignore below) since it's not something visitors should
 // ever land on or search for. Not linked from any nav — reach it by typing
 // the URL directly.
-import { getCollection } from 'astro:content';
+import { getArticles } from '../../lib/articles';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 import { shapesToHtml } from '../../lib/bannerArt';
 import { BANNER_SPECS } from '../../lib/bannerSpecs';
 
-const [latestArticle] = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+const [latestArticle] = (await getArticles()).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
 

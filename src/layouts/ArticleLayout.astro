@@ -1,5 +1,6 @@
 ---
-import { type CollectionEntry, getCollection, render } from 'astro:content';
+import { type CollectionEntry, render } from 'astro:content';
+import { getArticles } from '../lib/articles';
 import BaseLayout from './BaseLayout.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Button from '../components/Button.astro';
@@ -20,8 +21,8 @@ const toc = headings.filter((h) => h.depth === 2);
 const wordCount = (entry.body ?? '').trim().split(/\s+/).filter(Boolean).length;
 const readingTime = Math.max(1, Math.round(wordCount / 200));
 
-const related = (await getCollection('articles'))
-	.filter((a) => a.id !== entry.id && !a.data.draft)
+const related = (await getArticles())
+	.filter((a) => a.id !== entry.id)
 	.filter((a) => a.data.category === category || a.data.tags.some((t) => tags.includes(t)))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
 	.slice(0, 3);
