@@ -49,5 +49,10 @@
     "tsx": "^4.23.1",
     "turndown": "^7.2.4",
     "turndown-plugin-gfm": "^1.0.2"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0"
+    }
   }
 }
